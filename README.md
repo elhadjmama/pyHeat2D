@@ -168,8 +168,8 @@ python -m pytest tests        # or: python tests/test_steady_state.py
 
 ## Documentation
 
-- Guene El Hadji Mama, Ndao. Makha , Ba. Oumar, *A generic two-dimensional solver for heat diffusion problems and its
-  application to Earth heat transfer* (in submission): method and validation.
+- Guene El Hadji Mama, Ndao. Makha , Ba. Oumar, *Symbolic generation of finite-difference operators for 2D heat
+diffusion with mixed Dirichlet–Neumann boundary conditions: application to geodynamics* (in submission): method and validation.
 
 ## Authors and licence
 
